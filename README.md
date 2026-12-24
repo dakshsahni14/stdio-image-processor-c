@@ -51,7 +51,7 @@ int temp[1000][1000][3];
 
 ### 1. Prepare a P3 `.ppm` input image (optional helper)
 
-Because standard image viewers don't export ASCII P3 directly, `convert.py` uses Pillow outside C solely to convert PNG/JPG inputs into P3 `.ppm` (resized with `thumbnail()` to stay within `SIDE = 1000`):
+Because standard image viewers don't export ASCII P3 directly, `converter.py` uses Pillow outside C solely to convert PNG/JPG inputs into P3 `.ppm` (resized with `thumbnail()` to stay within `SIDE = 1000`):
 
 ```bash
 pip install pillow
