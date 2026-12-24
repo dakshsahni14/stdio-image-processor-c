@@ -1,0 +1,16 @@
+# Compiled C binaries
+*.exe
+*.out
+*.o
+
+# Generated PPM image files (large plain-text dumps)
+*.ppm
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Editor / OS clutter
+.vscode/
+Thumbs.db
+desktop.ini
